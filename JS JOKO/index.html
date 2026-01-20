@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bayu aditya</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>LOGIN</h2>
+
+      <div class="input-group">
+        <label>Username / Email</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="ketik username..."
+          onkeyup="cekUsername()"
+        />
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="ketik password..." />
+      </div>
+
+      <button onclick="login()">MASUK</button>
+
+      <p><a href="#">Lupa Password?</a></p>
+    </div>
+
+    <!-- JS tetap external -->
+    <script src="script.js"></script>
+  </body>
+</html>
